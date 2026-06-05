@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Bill Estimator</string>
+    <string name="select_month">Select Month</string>
+    <string name="units_hint">Enter units (1 – 1000 kWh)</string>
+    <string name="rebate_hint">Rebate: 0%</string>
+    <string name="calculate">Calculate</string>
+    <string name="save">Save Record</string>
+    <string name="view_records">View Records</string>
+    <string name="about">About</string>
+</resources>
