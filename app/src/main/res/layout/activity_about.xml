@@ -93,7 +93,7 @@
                         android:id="@+id/tvGithubUrl"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="https://github.com/yourusername/ElectricityBillEstimator"
+                        android:text="https://github.com/msyakirfiq/ElectricityBillEstimator.git"
                         android:textColor="@color/primary"
                         android:textSize="13sp"
                         android:textStyle="bold"
